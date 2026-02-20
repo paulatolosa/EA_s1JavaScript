@@ -113,7 +113,7 @@ const pi = 3.14159;
 const student = { name: "Andreu", age: 21 };
 student.age = 22; // ✅ This works! We are mutating the property, not the object reference.
 // student = { name: "Marc" }; // ❌ TypeError: We cannot point 'student' to a new object.
-
+student.name = "Marc";
 // 3. LET: Use it for values that MUST change
 let counter = 0;
 counter += 1; // ✅ Reassignment allowed.

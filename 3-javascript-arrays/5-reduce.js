@@ -1,24 +1,24 @@
 import { students } from "./0-data.js";
 
-let total1 = 0;
-for (let i = 0; i < points.length; i++) {
-  total += points[i];
-}
+// let total1 = 0;
+// for (let i = 0; i < points.length; i++) {
+//   total += points[i];
+// }
 
-const total2 = points.reduce((total, point) => {
-  return total + point;
-}, 0);
+// const total2 = points.reduce((total, point) => {
+//   return total + point;
+// }, 0);
 
-const total3 = points.reduce((total, point) => total + point, 0);
+// const total3 = points.reduce((total, point) => total + point, 0);
 
-const totalAges = students.reduce((total, student) => total + student.age, 0);
+// const totalAges = students.reduce((total, student) => total + student.age, 0);
 
 
 const developers = [
   {
     id: 1,
     name: "John",
-    skills: ["HTML", "React", "Javascript", "Java"],
+    skills: ["HTML", "React", "JavaScript", "Java"],
   },
   {
     id: 2,

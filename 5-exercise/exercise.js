@@ -11,9 +11,31 @@ fetch('https://jsonplaceholder.typicode.com/users/')
       // YOUR CODE STARTS HERE
       console.log("--- Processed Users ---");
       // 1. Filter even IDs
-      // 2. Map to clean objects {id, name, city}
-      // 3. Add Guest User at the start using Spread (...)
+      console.log("1.Filtrar per IDs parells");
+      const evenIDs = users.filter((user) => user.id % 2 == 0);
+      console.log(evenIDs);
       
+      // 2. Map to clean objects {id, name, city}
+      console.log("2.Mapejar objectes per id,name,citiy");
+      const mapObj = users.map(user => `${user.id}, ${user.name}, ${user.address.city}`);
+      console.log(mapObj);
+
+      // 3. Add Guest User at the start using Spread (...)
+      console.log("3. Afegir guest user al inici amb Spread")
+      const guestUser = 
+        {
+            name: "Paula Tolosa",
+            username: "ppaula",
+            city: "Barcelona",
+        };
+      
+      const update = [guestUser, ...users];
+      console.log(update);
+
       console.log("--- Statistics ---");
       // 4. Reduce to count total characters in names
+      const totCaract = users.reduce((caract, user) => 
+        caract + user.name.length,0);
+      console.log(totCaract);
+
   });

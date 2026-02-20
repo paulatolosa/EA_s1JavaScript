@@ -48,6 +48,7 @@ console.log(add(2, 3)); // 5 (always the same output)
 // Data should not be changed; use copies instead.
 
 const originalArray = [1, 2, 3, 4];
+console.log("Original Array:", originalArray); // [1, 2, 3, 4]
 
 //  ✅ Functional (Creates a new array)
 // Use Spread Operator to create a copy
@@ -61,6 +62,7 @@ originalArray.push(5);
 //  ✅ Update property without mutating the original object
 const user = { name: 'Juan', age: 25 };
 const updatedUser = { ...user, age: 26 };
+
 
 console.log("Original User:", user); // Age is still 25
 console.log("Updated User:", updatedUser); // New object with age 26
